@@ -1,0 +1,461 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: #525C60;
+    background: #FFFFFF;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: #274C5B;
+}
+
+button {
+    cursor: pointer;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 90px 50px;
+}
+
+.eyebrow {
+    font-family: 'Yellowtail', cursive;
+    font-size: 36px;
+    color: #7EB693;
+    display: block;
+}
+
+h2 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 800;
+    font-size: 50px;
+    line-height: 1.18;
+    color: #274C5B;
+}
+
+.white-title {
+    color: #FFFFFF;
+}
+
+.section-center {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 45px;
+}
+
+.section-center p {
+    margin-top: 16px;
+    font-size: 18px;
+    line-height: 1.65;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 50px;
+    gap: 20px;
+}
+
+.logo img {
+    width: 180px;
+    height: auto;
+    display: block;
+}
+
+.navigation {
+    display: flex;
+    gap: 24px;
+}
+
+.navigation a {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    background: #F9F8F8;
+    border-radius: 30px;
+    padding: 5px;
+}
+
+.search input {
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px 14px;
+}
+
+.search button {
+    background: #7EB693;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+}
+
+.cart {
+    border: 1px solid #D4D4D4;
+    background: #FFFFFF;
+    border-radius: 30px;
+    padding: 12px 20px;
+    color: #274C5B;
+    font-size: 16px;
+}
+
+.about-banner {
+    width: 100%;
+    max-height: 360px;
+    overflow: hidden;
+}
+
+.about-banner img {
+    width: 100%;
+    max-width: 100%;
+    height: 360px;
+    object-fit: cover;
+    display: block;
+}
+
+.about-intro {
+    background: #FFFFFF;
+}
+
+.about-intro-grid {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-intro-media {
+    flex: 0 0 46%;
+}
+
+.about-intro-media img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 30px;
+    display: block;
+}
+
+.about-intro-content {
+    flex: 1;
+}
+
+.about-intro-content p {
+    margin-top: 18px;
+    font-size: 18px;
+    line-height: 1.65;
+}
+
+.about-features {
+    margin-top: 28px;
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.about-feature {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    max-width: 280px;
+}
+
+.about-feature-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 16px;
+    background: #EFF6F1;
+    color: #274C5B;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.about-feature h3 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 1.25;
+    color: #274C5B;
+}
+
+.explore-btn {
+    display: inline-block;
+    margin-top: 34px;
+    padding: 20px 34px;
+    border-radius: 16px;
+    background: #274C5B;
+    color: #FFFFFF;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.why-choose {
+    width: 100%;
+    background: #F9F8F8;
+}
+
+.why-choose img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.team-card {
+    background: #F9F8F8;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.team-card img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    display: block;
+}
+
+.team-info {
+    padding: 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.team-info h3 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 800;
+    font-size: 25px;
+    color: #274C5B;
+}
+
+.role {
+    font-family: 'Yellowtail', cursive;
+    font-size: 22px;
+    color: #7EB693;
+}
+
+.team-socials {
+    display: flex;
+    gap: 14px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.offer-banner {
+    width: 100%;
+    max-height: 450px;
+    overflow: hidden;
+}
+
+.offer-banner img {
+    width: 100%;
+    max-width: 100%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+}
+
+.newsletter {
+    position: relative;
+    max-width: 1400px;
+    margin: 70px auto;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.newsletter-bg {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.newsletter-form {
+    position: absolute;
+    right: 3.5%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 43%;
+    height: 24%;
+    display: flex;
+    align-items: stretch;
+    gap: 2%;
+}
+
+.newsletter-form input {
+    flex: 1;
+    position: relative;
+    left: 2px;
+    min-width: 0;
+    height: 100%;
+    padding: 0 20px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    color: #274C5B;
+}
+
+.newsletter-form input::placeholder {
+    color: #ABABAB;
+    font-style: italic;
+}
+
+.newsletter-form button {
+    width: 38%;
+    height: 100%;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.footer {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 50px 20px 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-column h3 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    color: #274C5B;
+    margin-bottom: 20px;
+}
+
+.footer-column p {
+    margin: 12px 0;
+    line-height: 1.65;
+}
+
+.footer-contact {
+    text-align: right;
+}
+
+.footer-about {
+    max-width: 500px;
+    text-align: center;
+}
+
+.footer-about .logo img {
+    margin: 0 auto;
+}
+
+.footer-about p {
+    margin: 20px 0;
+    line-height: 1.65;
+}
+
+.socials {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.socials a {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: #EFF6F1;
+    color: #274C5B;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-utility a {
+    display: block;
+    margin: 12px 0;
+    font-size: 18px;
+}
+
+.copyright {
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid #D5D5D5;
+    padding: 20px 0;
+    margin-top: 20px;
+}
+
+@media (max-width: 900px) {
+    .header,
+    .about-intro-grid,
+    .newsletter {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-features {
+        justify-content: center;
+    }
+
+    .footer-contact {
+        text-align: center;
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .section {
+        padding: 50px 20px;
+    }
+
+    h2 {
+        font-size: 34px;
+    }
+
+    .about-banner,
+    .about-banner img,
+    .offer-banner,
+    .offer-banner img {
+        max-height: 240px;
+        height: 240px;
+    }
+
+    .newsletter-form input {
+        width: 100%;
+    }
+}
